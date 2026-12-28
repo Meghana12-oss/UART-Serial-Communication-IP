@@ -42,3 +42,11 @@ The UART transmitter and receiver were successfully designed and simulated using
 
 ## 9. Conclusion
 The project demonstrates successful UART serial communication using Verilog HDL and FSM-based design. The simulation verifies correct transmission and reception of 8-bit data.
+10. UART Block Diagram
+<img width="480" height="319" alt="image" src="https://github.com/user-attachments/assets/c65be4ee-605f-450e-8dd0-ce1f457684d6" />
+11. Simulation Waveform
+<img width="959" height="272" alt="waveform" src="https://github.com/user-attachments/assets/5eb4741d-d270-426b-8212-33e70fbe2d12" />
+12. Simulation Output
+<img width="960" height="540" alt="simulation_output" src="https://github.com/user-attachments/assets/8b7d024f-3344-4016-948d-18006402a6ef" />
+13. Final Result
+The UART transmitter and receiver successfully communicated through a loopback connection. The transmitted 8-bit data was received correctly, confirming the successful operation of the UART design.
